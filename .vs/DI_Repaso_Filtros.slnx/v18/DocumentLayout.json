@@ -1,0 +1,309 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|c:\\users\\practicas1\\source\\repos\\di_repaso_filtros\\di_repaso_filtros\\mvvm\\base\\mvbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|solutionrelative:di_repaso_filtros\\mvvm\\base\\mvbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|c:\\users\\practicas1\\source\\repos\\di_repaso_filtros\\di_repaso_filtros\\frontend\\dialogos\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|solutionrelative:di_repaso_filtros\\frontend\\dialogos\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|c:\\users\\practicas1\\source\\repos\\di_repaso_filtros\\di_repaso_filtros\\backend\\repositorio\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|solutionrelative:di_repaso_filtros\\backend\\repositorio\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|c:\\users\\practicas1\\source\\repos\\di_repaso_filtros\\di_repaso_filtros\\backend\\repositorio\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|solutionrelative:di_repaso_filtros\\backend\\repositorio\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|c:\\users\\practicas1\\source\\repos\\di_repaso_filtros\\di_repaso_filtros\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|solutionrelative:di_repaso_filtros\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|c:\\users\\practicas1\\source\\repos\\di_repaso_filtros\\di_repaso_filtros\\mvvm\\base\\validatableviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|solutionrelative:di_repaso_filtros\\mvvm\\base\\validatableviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|c:\\users\\practicas1\\source\\repos\\di_repaso_filtros\\di_repaso_filtros\\mvvm\\base\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|solutionrelative:di_repaso_filtros\\mvvm\\base\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|c:\\users\\practicas1\\source\\repos\\di_repaso_filtros\\di_repaso_filtros\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|solutionrelative:di_repaso_filtros\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|c:\\users\\practicas1\\source\\repos\\di_repaso_filtros\\di_repaso_filtros\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|solutionrelative:di_repaso_filtros\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|c:\\users\\practicas1\\source\\repos\\di_repaso_filtros\\di_repaso_filtros\\backend\\modelo\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|solutionrelative:di_repaso_filtros\\backend\\modelo\\vehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|c:\\users\\practicas1\\source\\repos\\di_repaso_filtros\\di_repaso_filtros\\backend\\modelo\\reparacione.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|solutionrelative:di_repaso_filtros\\backend\\modelo\\reparacione.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|c:\\users\\practicas1\\source\\repos\\di_repaso_filtros\\di_repaso_filtros\\backend\\modelo\\tallerlocaldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|solutionrelative:di_repaso_filtros\\backend\\modelo\\tallerlocaldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|c:\\users\\practicas1\\source\\repos\\di_repaso_filtros\\di_repaso_filtros\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|solutionrelative:di_repaso_filtros\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|c:\\users\\practicas1\\source\\repos\\di_repaso_filtros\\di_repaso_filtros\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9002304-630E-4619-88FB-891AD6462917}|DI_Repaso_Filtros\\DI_Repaso_Filtros.csproj|solutionrelative:di_repaso_filtros\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\Backend\\Repositorio\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "DI_Repaso_Filtros\\Backend\\Repositorio\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\Backend\\Repositorio\\GenericRepository.cs",
+              "RelativeToolTip": "DI_Repaso_Filtros\\Backend\\Repositorio\\GenericRepository.cs",
+              "ViewState": "AgIAAD8BAAAAAAAAAAAUwA8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:27:38.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\Backend\\Repositorio\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "DI_Repaso_Filtros\\Backend\\Repositorio\\IGenericRepository.cs",
+              "ToolTip": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\Backend\\Repositorio\\IGenericRepository.cs",
+              "RelativeToolTip": "DI_Repaso_Filtros\\Backend\\Repositorio\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:27:30.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ValidatableViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\MVVM\\Base\\ValidatableViewModel.cs",
+              "RelativeDocumentMoniker": "DI_Repaso_Filtros\\MVVM\\Base\\ValidatableViewModel.cs",
+              "ToolTip": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\MVVM\\Base\\ValidatableViewModel.cs",
+              "RelativeToolTip": "DI_Repaso_Filtros\\MVVM\\Base\\ValidatableViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:26:46.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MVBase.cs",
+              "DocumentMoniker": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\MVVM\\Base\\MVBase.cs",
+              "RelativeDocumentMoniker": "DI_Repaso_Filtros\\MVVM\\Base\\MVBase.cs",
+              "ToolTip": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\MVVM\\Base\\MVBase.cs",
+              "RelativeToolTip": "DI_Repaso_Filtros\\MVVM\\Base\\MVBase.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAYwKEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:26:38.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\MVVM\\Base\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "DI_Repaso_Filtros\\MVVM\\Base\\BaseViewModel.cs",
+              "ToolTip": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\MVVM\\Base\\BaseViewModel.cs",
+              "RelativeToolTip": "DI_Repaso_Filtros\\MVVM\\Base\\BaseViewModel.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:26:20.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.xaml",
+              "DocumentMoniker": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\Frontend\\Dialogos\\Login.xaml",
+              "RelativeDocumentMoniker": "DI_Repaso_Filtros\\Frontend\\Dialogos\\Login.xaml",
+              "ToolTip": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\Frontend\\Dialogos\\Login.xaml",
+              "RelativeToolTip": "DI_Repaso_Filtros\\Frontend\\Dialogos\\Login.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-03T07:24:23.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\App.xaml.cs",
+              "RelativeDocumentMoniker": "DI_Repaso_Filtros\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\App.xaml.cs",
+              "RelativeToolTip": "DI_Repaso_Filtros\\App.xaml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwCcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:22:18.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\App.xaml",
+              "RelativeDocumentMoniker": "DI_Repaso_Filtros\\App.xaml",
+              "ToolTip": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\App.xaml",
+              "RelativeToolTip": "DI_Repaso_Filtros\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-03T07:21:32.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "DI_Repaso_Filtros\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\AssemblyInfo.cs",
+              "RelativeToolTip": "DI_Repaso_Filtros\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:21:31.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Vehiculo.cs",
+              "DocumentMoniker": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\Backend\\Modelo\\Vehiculo.cs",
+              "RelativeDocumentMoniker": "DI_Repaso_Filtros\\Backend\\Modelo\\Vehiculo.cs",
+              "ToolTip": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\Backend\\Modelo\\Vehiculo.cs",
+              "RelativeToolTip": "DI_Repaso_Filtros\\Backend\\Modelo\\Vehiculo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:21:31.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Reparacione.cs",
+              "DocumentMoniker": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\Backend\\Modelo\\Reparacione.cs",
+              "RelativeDocumentMoniker": "DI_Repaso_Filtros\\Backend\\Modelo\\Reparacione.cs",
+              "ToolTip": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\Backend\\Modelo\\Reparacione.cs",
+              "RelativeToolTip": "DI_Repaso_Filtros\\Backend\\Modelo\\Reparacione.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:21:30.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TallerlocaldbContext.cs",
+              "DocumentMoniker": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\Backend\\Modelo\\TallerlocaldbContext.cs",
+              "RelativeDocumentMoniker": "DI_Repaso_Filtros\\Backend\\Modelo\\TallerlocaldbContext.cs",
+              "ToolTip": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\Backend\\Modelo\\TallerlocaldbContext.cs",
+              "RelativeToolTip": "DI_Repaso_Filtros\\Backend\\Modelo\\TallerlocaldbContext.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:21:24.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "DI_Repaso_Filtros\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\MainWindow.xaml",
+              "RelativeToolTip": "DI_Repaso_Filtros\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-03T07:05:55.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "DI_Repaso_Filtros\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\PRACTICAS1\\source\\repos\\DI_Repaso_Filtros\\DI_Repaso_Filtros\\MainWindow.xaml.cs",
+              "RelativeToolTip": "DI_Repaso_Filtros\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:05:54.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

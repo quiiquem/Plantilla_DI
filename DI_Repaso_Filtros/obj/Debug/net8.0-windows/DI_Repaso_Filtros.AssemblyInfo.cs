@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DI_Repaso_Filtros")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ce56ae8fe46558f43cb6e799ed4ce020adc33a8c")]
 [assembly: System.Reflection.AssemblyProductAttribute("DI_Repaso_Filtros")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DI_Repaso_Filtros")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

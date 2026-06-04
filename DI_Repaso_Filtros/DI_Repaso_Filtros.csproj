@@ -9,12 +9,19 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="Backend\Modelo\" />
-    <Folder Include="Frontend\ControlUsuario\" />
-    <Folder Include="Recursos\" />
+    <None Remove="Recursos\Iconos\clientes.png" />
+    <None Remove="Recursos\Iconos\insta.png" />
+    <None Remove="Recursos\Iconos\mecanico.png" />
+    <None Remove="Recursos\Iconos\tiktok.png" />
+    <None Remove="Recursos\Iconos\x.png" />
   </ItemGroup>
 
   <ItemGroup>
+    <Folder Include="Backend\Modelo\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MaterialDesignThemes" Version="5.3.1" />
     <PackageReference Include="MaterialDesignThemes.MahApps" Version="5.3.1" />
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.0" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.0">
@@ -24,6 +31,14 @@
     <PackageReference Include="Microsoft.EntityFrameworkCore.Proxies" Version="8.0.0" />
     <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="8.0.1" />
     <PackageReference Include="MySql.EntityFrameworkCore" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Recursos\Iconos\clientes.png" />
+    <Resource Include="Recursos\Iconos\insta.png" />
+    <Resource Include="Recursos\Iconos\mecanico.png" />
+    <Resource Include="Recursos\Iconos\tiktok.png" />
+    <Resource Include="Recursos\Iconos\x.png" />
   </ItemGroup>
 
 </Project>

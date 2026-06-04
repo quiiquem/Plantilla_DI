@@ -1,0 +1,96 @@
+﻿<UserControl x:Class="DI_Repaso_Filtros.Frontend.ControlUsuario.TreeViewMecanica"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:DI_Repaso_Filtros.Frontend.ControlUsuario"
+               xmlns:mat="http://metro.mahapps.com/winfx/xaml/controls"
+              xmlns:entidades="clr-namespace:DI_Repaso_Filtros.Backend.Modelo"
+             mc:Ignorable="d"
+             Loaded="TreeView_Loaded"
+             d:DesignHeight="450" d:DesignWidth="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Background="AntiqueWhite">
+            <TextBlock Text=" TREEVIEW" Foreground="Black" FontWeight="Bold"
+                       FontSize="20"/>
+            
+            <!--FILTRO CHECKBOX-->
+            <TextBlock Text="REPARACIONES PENDIENTES" Foreground="Black" VerticalAlignment="Center"
+                       Margin="20,0,10,0" FontSize="15" FontWeight="DemiBold"/>
+            <CheckBox IsChecked="{Binding filtro_reparacionesnoacabadas,UpdateSourceTrigger=PropertyChanged}" 
+                      VerticalAlignment="Center" HorizontalAlignment="Center"/>
+
+            <!--FECHA FILTRO 1-->
+            <TextBlock Text="FECHA DE ENTRADA" Foreground="Black" FontWeight="DemiBold" VerticalAlignment="Center"
+                       FontSize="15" Margin="15,0,10,0"/>
+            <DatePicker SelectedDate="{Binding filtro_fechaentrada}" mat:TextBoxHelper.Watermark="Selecciona la fecha de entrada"/>
+        </StackPanel>
+        <!--ROW 2-->
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Background="AntiqueWhite">
+            <TextBlock Text="FECHA DE SALIDA" Foreground="Black" FontWeight="DemiBold" VerticalAlignment="Center"
+             FontSize="15" Margin="15,0,10,0"/>
+            <DatePicker SelectedDate="{Binding filtro_fechaentrada}" mat:TextBoxHelper.Watermark="Selecciona la fecha de entrada"/>
+
+            <!--FILTRAR ESTADO-->
+            <TextBlock Text="FILTRAR POR ESTADO" Foreground="Black" FontWeight="DemiBold" VerticalAlignment="Center"
+  FontSize="15" Margin="15,0,10,0"/>
+            <ComboBox SelectedValue="{Binding Reparacione.Estado}" ItemsSource="{Binding listaEstados}" Width="100"
+                      mat:TextBoxHelper.Watermark="Selecciona..."/>
+
+            <!--BOTONES-->
+            <Button Margin="20,0" Background="#38ff4f" Style="{StaticResource MahApps.Styles.Button.Circle}" Width="40"
+                    Height="40" BorderBrush="Black" BorderThickness="3" Click="Filtrar_TreeView"/>
+
+            <Button Background="#d91e3a" Style="{StaticResource MahApps.Styles.Button.Circle}" Width="40"
+        Height="40" BorderBrush="Black" BorderThickness="3" Click="Filtrar_TreeView"/>
+
+        </StackPanel>
+        
+        <!--<TreeView, primero se declara (obviamente) poniendo en itemssource la lista q va a mostrar en nivel 1-->
+        <TreeView Grid.Row="2" Background="AntiqueWhite" ItemsSource="{Binding listaMecanicos}" Foreground="Black">
+            <TreeView.Resources>
+                <!--Nivel 1 : Mecanico-->
+                <HierarchicalDataTemplate DataType="{x:Type entidades:Mecanico}" ItemsSource="{Binding Reparaciones}">
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Left">
+                        <TextBlock Text="{Binding Nombre}" FontSize="20"/>
+                        <TextBlock Text=" - " FontSize="20" FontWeight="Bold"/>
+                        <TextBlock Text="{Binding Especialidad}" FontSize="20"/>
+                        <TextBlock Text=" - " FontSize="20" FontWeight="Bold"/>
+                        <TextBlock Text="{Binding Activo}" FontSize="20"/>
+                    </StackPanel>
+                </HierarchicalDataTemplate>
+                <!--Nivel 2: Reparaciones (llamando a vehiculos para 3er y ultimo)-->
+                <HierarchicalDataTemplate DataType="{x:Type entidades:Reparacione}" ItemsSource="{Binding listaVehiculos}" >
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Left">
+                        <TextBlock Text="{Binding FechaEntrada}" FontSize="20" FontWeight="Bold"/>
+                        <TextBlock Text=" - " FontSize="20" FontWeight="Bold" FontStyle="Italic"/>
+                        <TextBlock Text="{Binding Descripcion}" FontSize="20"/>
+                        <TextBlock Text=" - " FontSize="20" FontWeight="Bold"/>
+                        <TextBlock Text="{Binding Estado}" FontSize="20"/>
+                        <TextBlock Text=" - " FontSize="20" FontWeight="Bold"/>
+                        <TextBlock Text="{Binding Coste}" FontSize="20"/>
+                    </StackPanel>
+                </HierarchicalDataTemplate>
+                
+                <!--Nivel 3: VEHICULOS (ULTIMO NIVEL, ES SOLO DATATEMPLATE)-->
+                <DataTemplate DataType="{x:Type entidades:Vehiculo}">
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Left">
+                        <TextBlock Text="{Binding Modelo}"  FontSize="20" FontWeight="Bold"/>
+                        <TextBlock Text=" - " FontSize="20" FontWeight="Bold" FontStyle="Italic"/>
+                        <TextBlock Text="{Binding Marca}" FontSize="20"/>
+                        <TextBlock Text=" - " FontSize="20" FontWeight="Bold" FontStyle="Italic"/>
+                        <TextBlock Text="{Binding Año}" FontSize="20"/>
+                        <TextBlock Text=" - " FontSize="20" FontWeight="Bold" FontStyle="Italic"/>
+                        <TextBlock Text="{Binding Matricula}" FontSize="20"/>
+                    </StackPanel>
+                </DataTemplate>
+            </TreeView.Resources>
+        </TreeView>
+    </Grid>
+</UserControl>

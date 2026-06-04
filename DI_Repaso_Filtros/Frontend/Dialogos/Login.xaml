@@ -1,12 +1,50 @@
-﻿<Window x:Class="DI_Repaso_Filtros.Frontend.Dialogos.Login"
+﻿<mat:MetroWindow x:Class="DI_Repaso_Filtros.Frontend.Dialogos.Login"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:DI_Repaso_Filtros.Frontend.Dialogos"
         mc:Ignorable="d"
-        Title="Login" Height="450" Width="800">
+         xmlns:mat="http://metro.mahapps.com/winfx/xaml/controls"
+  Title="LOGIN" Height="650" Width="1200">
     <Grid>
-        
+
+        <Grid.Background>
+            <LinearGradientBrush StartPoint="0,0.5" EndPoint="1,0.5">
+                <GradientStop Color="#b22d2f" Offset="0.0"/>
+                <GradientStop Color="#1b63b8" Offset="1.0"/>
+            </LinearGradientBrush>
+        </Grid.Background>
+
+
+        <StackPanel Orientation="Vertical" Width="600" VerticalAlignment="Bottom" Height="605" Panel.ZIndex="10">
+            <StackPanel.Background>
+                <SolidColorBrush Color="#222222"/>
+            </StackPanel.Background>
+            <TextBlock Text="L O G I N" FontSize="60" Foreground="White" HorizontalAlignment="Center" Margin="0,50"/>
+
+            <TextBlock Text="Por favor introduce tu usuario y clave" Foreground="Gray" HorizontalAlignment="Center" Margin="0,-40"
+                       FontSize="19"/>
+
+            <TextBox mat:TextBoxHelper.Watermark="Username" HorizontalAlignment="Center" Foreground="Gray" FontSize="20"
+                     Background="Transparent" BorderBrush="CadetBlue" BorderThickness="2" Width="400" Height="70"/>
+
+            <PasswordBox mat:TextBoxHelper.Watermark="Contraseña" HorizontalAlignment="Center" Foreground="Gray" FontSize="20"
+           Background="Transparent" BorderBrush="CadetBlue" BorderThickness="2" Width="400" Margin="0,30" Height="70"/>
+
+            <TextBlock Text="¿Has olvidado la contraseña?" Foreground="White" HorizontalAlignment="Center"
+                       FontSize="18" FontWeight="Bold"/>
+
+            <Button BorderBrush="Green" Width="200" Height="70" Background="Transparent" Content="Login" Foreground="Gray"
+                    FontSize="16" BorderThickness="2" Margin="0,20" Click="abrir_main"/>
+
+            <StackPanel Orientation="Horizontal" Height="50" HorizontalAlignment="Center">
+                <Image Source="/Recursos/Iconos/x.png" Margin="15,0"/>
+                <Image Source="/Recursos/Iconos/tiktok.png" Margin="0,0"/>
+                <Image Source="/Recursos/Iconos/insta.png" Margin="15,0"/>
+            </StackPanel>
+        </StackPanel>
+
     </Grid>
-</Window>
+
+    </mat:MetroWindow>

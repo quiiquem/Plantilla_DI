@@ -5,6 +5,10 @@ using System.Data;
 using System.Windows;
 using DI_Repaso_Filtros.Frontend.Dialogos;
 using DI_Repaso_Filtros.Backend.Modelo;
+using DI_Repaso_Filtros.Backend.Repositorio;
+using Microsoft.Extensions.Logging;
+using DI_Repaso_Filtros.Frontend.ControlUsuario;
+using DI_Repaso_Filtros.MVVM;
 
 namespace DI_Repaso_Filtros
 {
@@ -24,6 +28,7 @@ namespace DI_Repaso_Filtros
             // Configurar los servicios
             ConfigureServices(serviceCollection);
             // Construir el proveedor de servicios
+            
             _serviceProvider = serviceCollection.BuildServiceProvider();
         }
 
@@ -45,13 +50,18 @@ namespace DI_Repaso_Filtros
 
             //Los mis
             services.AddTransient<MainWindow>();
-
-            services.AddTransient<Login>();
+            services.AddTransient<VMTaller>();
+            services.AddTransient<UCCliente>();
+            services.AddTransient<TreeViewMecanica>();
+            services.AddTransient<VehiculoRepository>();
+            services.AddTransient<ReparacioneRepository>();
 
             System.Diagnostics.PresentationTraceSources.DataBindingSource.Switch.Level =
     System.Diagnostics.SourceLevels.Warning;
 
         }
+
+
         protected override void OnStartup(StartupEventArgs e)
         {
             // Se genera la ventana de Login

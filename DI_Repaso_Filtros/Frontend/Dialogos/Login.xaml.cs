@@ -1,4 +1,6 @@
-﻿using System;
+﻿using MahApps.Metro.Controls;
+using Microsoft.Extensions.DependencyInjection;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -17,11 +19,21 @@ namespace DI_Repaso_Filtros.Frontend.Dialogos
     /// <summary>
     /// Lógica de interacción para Login.xaml
     /// </summary>
-    public partial class Login : Window
+    public partial class Login : MetroWindow
     {
-        public Login()
+        private readonly IServiceProvider _serviceProvider;
+
+        public Login(IServiceProvider serviceProvider)
         {
             InitializeComponent();
+            _serviceProvider = serviceProvider;
+        }
+
+        public void abrir_main(object sender, EventArgs e)
+        {
+            var main = _serviceProvider.GetRequiredService<MainWindow>();
+            main.Show();
+            this.Close();
         }
     }
 }
